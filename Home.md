@@ -60,6 +60,6 @@ m.bar  # => NoMethodError
 
 This library was originally created as a proof of concept to solve the multi-mixin problem, where multiple modules with the same method could create a conflict.
 
-In practice this "problem" never really materialized in the wild, as Ruby programmers quickly learned various techniques to avoid such issues. Eventually Ruby also added refinements, which further mitigated the issue.
+In practice this "problem" never really materialized in the wild, as Ruby programmers quickly learned various techniques and the discipline to avoid such issues. Eventually Ruby also added refinements, which further mitigated the issue.
 
 And so I doubt you will ever actually need this library in practice. But, I have left it out there just in case someone still does find it useful.
